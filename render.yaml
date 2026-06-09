@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: faceplate-ems
+    env: static
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
